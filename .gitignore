@@ -1,0 +1,28 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Generated QR codes
+qrcodes/*
+!qrcodes/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
